@@ -118,3 +118,8 @@ tests/                 what it must keep getting right
 The same lesson, learned in real pools on the BRACU Duburi AUVs, is why later
 vision work moved from colour rules to learned detectors trained on underwater
 data.
+
+
+## Licence
+
+[MIT](LICENSE). Use it, change it, and keep my name on it.
